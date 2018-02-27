@@ -33,7 +33,7 @@ We used logistic regression with lasso and a shallow decision tree with six dept
 training accuracy
 0.9115004855940434
 testing accuracy
- 0.910536537994659
+0.910536537994659
 ```
 ``` js
 *** Decision Tree ***
