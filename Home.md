@@ -31,35 +31,35 @@ We used logistic regression with lasso and a shallow decision tree with six dept
 ``` js
 *** logistic regression ***
 training accuracy
-0.9117837487860149
+0.9115004855940434
 testing accuracy
-0.9101723719349356
+ 0.910536537994659
 ```
 ``` js
 *** Decision Tree ***
 training accuracy
-0.9239640660407898
+0.9234784719974102
 test accuracy
-0.915270696771061
+0.9133891721291576
 ```
 **F1 Score**
 ``` js
 *** logistic regression ***
 highest F1 score 
-0.6076867295141407
+0.6070381231671554
 best threshold
 0.2631578947368421
 maximum number to reach out
-2261
+2255
 ```
 ``` js
 *** Decision Tree ***
 highest F1 score 
-0.6344063099552335
+0.6238819320214669
 best threshold
-0.21052631578947367
+0.2631578947368421
 maximum number to reach out
-2815
+2635
 ```
 
 
