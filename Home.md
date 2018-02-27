@@ -1,5 +1,5 @@
 
-# Welcome to our Telemarketing Promotion Project.
+# The selection of potential customers for a telemarketing promotion.
 
 ## Introduction 
 This project is about telephone marketing. A bank wants to sell a financial product. The way to promote this product is through direct telephone call to a potential customer. We have a large data set of customers, containing some personal information, and purchase history etc. Given the large size of data set of clients, it is neither practical nor cost-efficient for a business to contact every customer. Therefore it is beneficial to select only a portion of the population that has a high probability to buy this product. The selection of the potential customers forms a typical **classification problem** with a **binary response**.
