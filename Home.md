@@ -72,6 +72,8 @@ Using the probability threshold which gives the best F1. Logistic regression say
 
 # Tree
 
+![Graph of Decision Tree]
+(https://github.com/jinghanY/App517/blob/jinghan/milestone_1/tree.png)
 
 
 
