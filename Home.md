@@ -6,7 +6,7 @@ This project is about telephone marketing. A bank wants to sell a financial prod
 
 # First Milestone
 # Dataset 
-The original dataset contains 41188 datapoints and 20 features, where 10 numberic features and 10 categorical features. We randomly selected 40% datapoints for training.
+The original dataset contains 41188 datapoints and 20 features, where 10 numberic features and 10 categorical features. We randomly selected 40% datapoints for testing.
 
 ## Data Preprocess
 Exploring knowledge of features, and then modifying and maybe designing new features are very important to final results of analysis. Sometimes it is much more important than the choice of algorithms.
