@@ -14,7 +14,7 @@ Exploring knowledge of features, and then modifying and maybe designing new feat
 - **unkown categorical value** We treat "unkown" as an independent feature. Because it also contains some information. For instance, an client would check "unkown", if he/she doesn't want to tell his/her marital status. 
 
 ## Evaluation
-Usually the first measure is the test accuracy. But in the real industry, there are some cases, even though the test accuracy seems big, it is similar to the base line of predicting the majoring class. For example, we have a large data set of customers, there are only a little percentage, say 5%, will buy a product. Our job is to predict who will buy such product. Model test accuracy is not very valuable for this case. Even if test accuracy is 95%, it is just equal to to the base line of predicting the majoring class. In this case, we might also care about F1 score, a trade off combination measure of precision and recall. I discussed more details of it for this particular bank telemarketing data set.
+Usually the first measure is the test accuracy. But in the real industry, there are some cases, even though the test accuracy seems big, it is similar to the base line of predicting the majoring class. For example, we have a large data set of customers, there are only a little percentage, say 5%, will buy a product. Our job is to predict who will buy such product. Model test accuracy is not very valuable for this case. Even if test accuracy is 95%, it is just equal to to the base line of predicting the majoring class. In this case, we might also care about F1 score, a trade off combination measure of precision and recall. I discussed more details of it for this particular bank telemarketing data set. Instead of accuracy, we also used AUC to show the performance, since AUC is a very good indicator for imbalance data. 
 
 # Feature Selection
 We used logistic regression with lasso and a shallow decision tree with six depth to do feature selection.
@@ -34,6 +34,8 @@ training accuracy
 0.9115004855940434
 testing accuracy
 0.910536537994659
+testing AUC
+0.9351311485694433
 ```
 ``` js
 *** Decision Tree ***
@@ -41,6 +43,8 @@ training accuracy
 0.9234784719974102
 test accuracy
 0.9133891721291576
+testing AUC
+0.929719460223673
 ```
 **F1 Score**
 ``` js
