@@ -82,6 +82,6 @@ This is nice when our data points aren't easily separated by a single hyperplane
 
 ![ROC for Logistic regression](https://github.com/jinghanY/App517/blob/jinghan/milestone_1/logistic.png)
 ![ROC for Decision Tree](https://github.com/jinghanY/App517/blob/jinghan/milestone_1/tree.png)
-
+![ROC for Logistic regression](https://github.com/jinghanY/App517/blob/jinghan/milestone_1/tree_structure.png)
 
 
